@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Main-Class: ExpenseTrackerGUI
+Class-Path: jackson-datatype-jsr310-2.16.2.jar jackson-core-2.16.2.jar j
+ ackson-databind-2.16.2.jar jackson-annotations-2.16.2.jar
+

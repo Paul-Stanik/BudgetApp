@@ -1,0 +1,14 @@
+<component name="ArtifactManager">
+  <artifact build-on-make="true" name="BudgetApp:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/BudgetApp_jar</output-path>
+    <root id="root">
+      <element id="archive" name="BudgetApp.jar">
+        <element id="module-output" name="BudgetApp" />
+      </element>
+      <element id="library" level="project" name="Maven: com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.16.2" />
+      <element id="library" level="project" name="Maven: com.fasterxml.jackson.core:jackson-core:2.16.2" />
+      <element id="library" level="project" name="Maven: com.fasterxml.jackson.core:jackson-databind:2.16.2" />
+      <element id="library" level="project" name="Maven: com.fasterxml.jackson.core:jackson-annotations:2.16.2" />
+    </root>
+  </artifact>
+</component>
